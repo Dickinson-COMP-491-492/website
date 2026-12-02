@@ -20,6 +20,7 @@ After you have written your initial draft you may elect to use AI tools to revis
    - Justify why based on your ethical analysis that is the _right_ decision.
    - Identify any confounding factors that you think would make it difficult to do the _right_ thing.
 3. Write a initial draft of a blog post describing the case study, the decision that is being made, what you think is the right decision, why based on your ethical analysis you think it is the right decision, and what might make doing the right thing difficult in practice.
+3. Submit your initial draft. See [Submitting the Assignment](#submitting-the-assignment) below.
 4. Revise your draft, optionally with the use of AI tools.
 5. Submit your assignment. See [Submitting the Assignment](#submitting-the-assignment) below.
 
