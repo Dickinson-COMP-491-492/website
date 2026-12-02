@@ -22,7 +22,7 @@ This assignment is made up of the following parts.
 
 Identify a real-world ethical case study that is technology related, of interest to you, and distinct from the ones we have read about or discussed in class. 
 - The case-study you select must:
-  - Be a specific event, decision, product or feature created, etc. that was actually happened.
+  - Be a specific event, decision, product or feature created, etc. that actually happened.
   - Contain identifiable ethical issues to be analyzed.
   - Be supported by numerous sources that provide sufficient information for you to perform an analysis.
 - The following are some examples that illustrate the types of cases that would be appropriate. However, you are free to choose your own case.

@@ -9,7 +9,7 @@ The initial draft of your blog post must be written entirely by you. This builds
 **You must save and submit your initial draft.** See [Submitting the Assignment](#submitting-the-assignment) below.
 
 After you have written your initial draft you may elect to use AI tools to revise your writing.  The following sources provide useful suggestions on how to use AI for **revision** that are compatible with the policy for this assignment and this course:
-- [How AI can help proofread and edit your essays](https://www.microsoft.com/en-us/microsoft-365-life-hacks/writing/how-ai-can-help-you-proofread-and-edit-essays)
+- [How to Proofread an Essay With AI Without Sounding Robotic](https://ainativestudent.com/blog/how-to-proofread-essay-with-ai/#keep-your-voice-with-two-comparison-tricks)
 - [Five Ways AI Can Help You Edit Your Work](https://www.oxbridgeediting.co.uk/blog/five-ways-ai-can-help-you-edit-your-work/)
 
 ## Assignment
