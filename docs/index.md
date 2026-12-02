@@ -44,7 +44,7 @@ T 11/24/26  | C24: Agile Game Round 2                        | [WA02]         | 
 R 11/26/26  | **Thanksgiving Break**
 &nbsp;      |
 T 12/01/26  | C25: Work Day (Team meetings)                  |                | [PE]07 (Mon. noon) 
-R 12/03/26  | C26: WA02 Workshop                             | [ER05]         | [WA02] Draft x 2
+R 12/03/26  | C26: WA02 Workshop                             | [ER05][PP02]   | [WA02] Draft x 2
 T 12/08/26  | C27: Work Day (Team meetings)                  |                | [ER05]<br>[PE]08 (Mon. noon) 
 R 12/10/26  | C28: Wrap up                                   | [ER06]         |
 &nbsp;      |
@@ -73,9 +73,7 @@ W 12/16/26  | **2:00pm - Presentations**                     |                | 
 [PE]: assignments/PE-ProjectEffectiveness.md
 
 [PP01]: assignments/PP01-TechSpikePresentation.md
-<!--
 [PP02]: assignments/PP02-StatusReportPresentation.md
--->
 
 [ER01]: assignments/ER-EventReflection.md#er01---can-a-computer-program-think-like-a-human-929-700pm-ats
 [ER02]: assignments/ER-EventReflection.md#er02---ethics-in-ai-1027-530-700-stern-great-room--live-stream
