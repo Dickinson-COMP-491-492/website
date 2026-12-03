@@ -45,10 +45,10 @@ R 11/26/26  | **Thanksgiving Break**
 &nbsp;      |
 T 12/01/26  | C25: Work Day (Team meetings)                  |                | [PE]07 (Mon. noon) 
 R 12/03/26  | C26: WA02 Workshop                             | [ER05], [PP02] | [WA02] Draft x 2
-T 12/08/26  | C27: Work Day (Team meetings)                  |                | [ER05]<br>[PE]08 (Mon. noon) 
+T 12/08/26  | C27: Work Day (Team meetings)                  |                | [PE]08 (Mon. noon) 
 R 12/10/26  | C28: Wrap up                                   | [ER06]         |
 &nbsp;      |
-W 12/16/26  | **2:00pm - Presentations**                     |                | [PP02], [WA02], [ER06]
+W 12/16/26  | **2:00pm - Presentations**                     |                | [PP02], [WA02]<br>[ER05], [ER06]
 
 [Clarke Forum Event]: https://www.clarkeforum.org/tuesday-september-29-2026/
 [Ethics and AI]: https://tinyurl.com/dson-ethics-ai-2026
@@ -78,6 +78,8 @@ W 12/16/26  | **2:00pm - Presentations**                     |                | 
 [ER01]: assignments/ER-EventReflection.md#er01---can-a-computer-program-think-like-a-human-929-700pm-ats
 [ER02]: assignments/ER-EventReflection.md#er02---ethics-in-ai-1027-530-700-stern-great-room--live-stream
 [ER04]: assignments/ER-EventReflection.md#er04---2-options---pick-one
+[ER05]: assignments/ER-EventReflection.md#er05---revision-process
+[ER06]: assignments/ER-EventReflection.md#er06---open-source-project-work-reflection
 
 [WA01]: assignments/WA01-EthicalCaseAnalysis.md
 [WA02]: assignments/WA02-EthicalCaseStudyBlogPost.md
