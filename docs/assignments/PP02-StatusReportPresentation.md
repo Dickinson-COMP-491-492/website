@@ -46,6 +46,15 @@ The presentation and presenters should aim to meet the following criteria:
   - Demonstrate understanding of technical details and the ability to explain these details to the audience.
   - Convince the audience that substantial effort has been invested in the project, equivalent to the expected time investment per week.
 
+### Submitting Slides
+
+Submit your team’s slides by:
+
+1. Adding the pptx file to the team’s directory in the course repository or otherwise making them available (e.g. shared Google Slides).
+2. Adding a link to the slides with the text “PP01 
+3. Presentation Slides” under the “Project Documents” heading in the team’s README.
+4. Creating a pull request to the course repository for these changes.
+
 ### Acknowledgements
 
 This assignment builds from and adapts ideas and content from the following activities created by others:
