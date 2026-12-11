@@ -51,9 +51,8 @@ The presentation and presenters should aim to meet the following criteria:
 Submit your team’s slides by:
 
 1. Adding the pptx file to the team’s directory in the course repository or otherwise making them available (e.g. shared Google Slides).
-2. Adding a link to the slides with the text “PP01 
-3. Presentation Slides” under the “Project Documents” heading in the team’s README.
-4. Creating a pull request to the course repository for these changes.
+2. Adding a link to the slides with the text “PP02 Presentation Slides” under the “Project Documents” heading in the team’s README.
+3. Creating a pull request to the course repository for these changes.
 
 ### Acknowledgements
 
